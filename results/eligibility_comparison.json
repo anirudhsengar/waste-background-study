@@ -1,0 +1,200 @@
+{
+ "class_counts": {
+  "cardboard": {
+   "excluded": 50,
+   "eligible": 11
+  },
+  "glass": {
+   "excluded": 9,
+   "eligible": 65
+  },
+  "metal": {
+   "excluded": 10,
+   "eligible": 52
+  },
+  "paper": {
+   "excluded": 41,
+   "eligible": 48
+  },
+  "plastic": {
+   "excluded": 8,
+   "eligible": 64
+  },
+  "trash": {
+   "excluded": 2,
+   "eligible": 18
+  }
+ },
+ "median_object_area": {
+  "eligible": 0.35025709502551017,
+  "excluded_with_polygon": 0.7842594068877551
+ },
+ "median_crop_loss": {
+  "eligible": 0.0,
+  "excluded_with_polygon": 0.15801554693979902
+ },
+ "ensembles_and_svms": [
+  {
+   "model": "Color SVM",
+   "rep": "0",
+   "n_eligible": 258,
+   "n_excluded": 120,
+   "acc_eligible": 0.7209302325581395,
+   "acc_excluded": 0.8166666666666667,
+   "diff": -0.09573643410852717,
+   "std_acc_eligible": 0.6685368386757276,
+   "std_acc_excluded": 0.701952796776645,
+   "std_diff": -0.033415958100917464,
+   "acc_eligible_lo": 0.6654669646635633,
+   "acc_excluded_lo": 0.7413793103448276,
+   "diff_lo": -0.18318833015905897,
+   "std_acc_eligible_lo": 0.6016437756108248,
+   "std_acc_excluded_lo": 0.5860361383009515,
+   "std_diff_lo": -0.16917043516565997,
+   "acc_eligible_hi": 0.7738129447181171,
+   "acc_excluded_hi": 0.8839285714285714,
+   "diff_hi": -0.0046644437958162045,
+   "std_acc_eligible_hi": 0.7368059253295597,
+   "std_acc_excluded_hi": 0.8197747205487317,
+   "std_diff_hi": 0.09924034975435303
+  },
+  {
+   "model": "SIFT SVM",
+   "rep": "0",
+   "n_eligible": 258,
+   "n_excluded": 120,
+   "acc_eligible": 0.46511627906976744,
+   "acc_excluded": 0.65,
+   "diff": -0.1848837209302326,
+   "std_acc_eligible": 0.4823252364919032,
+   "std_acc_excluded": 0.5210417114753159,
+   "std_diff": -0.038716474983412685,
+   "acc_eligible_lo": 0.4022130194128028,
+   "acc_excluded_lo": 0.5573770491803278,
+   "diff_lo": -0.2927719841481172,
+   "std_acc_eligible_lo": 0.4110198411475345,
+   "std_acc_excluded_lo": 0.40987376012033244,
+   "std_diff_lo": -0.17261560839990403,
+   "acc_eligible_hi": 0.5298507462686567,
+   "acc_excluded_hi": 0.7364443084455322,
+   "diff_hi": -0.07144689006002877,
+   "std_acc_eligible_hi": 0.5567759649227092,
+   "std_acc_excluded_hi": 0.6361376336172873,
+   "std_diff_hi": 0.09361166453600517
+  },
+  {
+   "model": "ResNet-18 (PF)",
+   "rep": "ens",
+   "n_eligible": 258,
+   "n_excluded": 120,
+   "acc_eligible": 0.9263565891472868,
+   "acc_excluded": 0.9333333333333333,
+   "diff": -0.006976744186046546,
+   "std_acc_eligible": 0.9034430076096741,
+   "std_acc_excluded": 0.8909367516955592,
+   "std_diff": 0.012506255914114917,
+   "acc_eligible_lo": 0.8924302788844621,
+   "acc_excluded_lo": 0.8854899261669379,
+   "diff_lo": -0.06032547744575878,
+   "std_acc_eligible_lo": 0.8497205475686138,
+   "std_acc_excluded_lo": 0.7973375226216739,
+   "std_diff_lo": -0.08251364224807084,
+   "acc_eligible_hi": 0.9561752988047809,
+   "acc_excluded_hi": 0.9743589743589743,
+   "diff_hi": 0.05021552592894329,
+   "std_acc_eligible_hi": 0.9512616856986582,
+   "std_acc_excluded_hi": 0.9694457754732146,
+   "std_diff_hi": 0.11917712016198706
+  },
+  {
+   "model": "ResNet-18 (FT)",
+   "rep": "ens",
+   "n_eligible": 258,
+   "n_excluded": 120,
+   "acc_eligible": 0.9031007751937985,
+   "acc_excluded": 0.9416666666666667,
+   "diff": -0.03856589147286815,
+   "std_acc_eligible": 0.8987240383073715,
+   "std_acc_excluded": 0.9122311122582125,
+   "std_diff": -0.013507073950841053,
+   "acc_eligible_lo": 0.8643410852713178,
+   "acc_excluded_lo": 0.896,
+   "diff_lo": -0.09392798389807958,
+   "std_acc_eligible_lo": 0.8515774829424371,
+   "std_acc_excluded_lo": 0.8274770093222473,
+   "std_diff_lo": -0.09677100674437132,
+   "acc_eligible_hi": 0.9377431906614786,
+   "acc_excluded_hi": 0.9802028732284992,
+   "diff_hi": 0.018847508969794584,
+   "std_acc_eligible_hi": 0.9385411454987721,
+   "std_acc_excluded_hi": 0.9799070475793014,
+   "std_diff_hi": 0.08126385660262378
+  },
+  {
+   "model": "MobileNetV3-L",
+   "rep": "ens",
+   "n_eligible": 258,
+   "n_excluded": 120,
+   "acc_eligible": 0.9612403100775194,
+   "acc_excluded": 0.9666666666666667,
+   "diff": -0.005426356589147252,
+   "std_acc_eligible": 0.9639536132591687,
+   "std_acc_excluded": 0.9475259890165039,
+   "std_diff": 0.016427624242664862,
+   "acc_eligible_lo": 0.936087969924812,
+   "acc_excluded_lo": 0.9304347826086956,
+   "diff_lo": -0.04464467189314756,
+   "std_acc_eligible_lo": 0.9395233251622664,
+   "std_acc_excluded_lo": 0.8814399313396394,
+   "std_diff_lo": -0.03961033334669894,
+   "acc_eligible_hi": 0.9838709677419355,
+   "acc_excluded_hi": 0.9924812030075187,
+   "diff_hi": 0.036329775511593956,
+   "std_acc_eligible_hi": 0.9849976582468533,
+   "std_acc_excluded_hi": 0.9970115618263766,
+   "std_diff_hi": 0.08549173983545809
+  },
+  {
+   "model": "Swin-T",
+   "rep": "ens",
+   "n_eligible": 258,
+   "n_excluded": 120,
+   "acc_eligible": 0.9806201550387597,
+   "acc_excluded": 0.95,
+   "diff": 0.0306201550387597,
+   "std_acc_eligible": 0.983013103151992,
+   "std_acc_excluded": 0.9134010123170014,
+   "std_diff": 0.06961209083499054,
+   "acc_eligible_lo": 0.9616858237547893,
+   "acc_excluded_lo": 0.9065420560747663,
+   "diff_lo": -0.009631573215658338,
+   "std_acc_eligible_lo": 0.9662497019087556,
+   "std_acc_excluded_lo": 0.8264526993925142,
+   "std_diff_lo": -0.0016758709199046506,
+   "acc_eligible_hi": 0.9960629921259843,
+   "acc_excluded_hi": 0.984251968503937,
+   "diff_hi": 0.07645537876167416,
+   "std_acc_eligible_hi": 0.9964726631393298,
+   "std_acc_excluded_hi": 0.9839466089466089,
+   "std_diff_hi": 0.15674269062697652
+  }
+ ],
+ "seed_diff_range": {
+  "MobileNetV3-L": [
+   -0.05910852713178294,
+   0.032945736434108586
+  ],
+  "ResNet-18 (FT)": [
+   -0.07790697674418601,
+   -0.029651162790697683
+  ],
+  "ResNet-18 (PF)": [
+   -0.04127906976744189,
+   -0.006976744186046546
+  ],
+  "Swin-T": [
+   0.0040697674418604946,
+   0.011240310077519466
+  ]
+ }
+}

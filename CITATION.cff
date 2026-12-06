@@ -1,0 +1,46 @@
+cff-version: 1.2.0
+message: "If you use this code or the shipped predictions, please cite the paper below."
+title: "How Much Does the Background Matter in Waste Classification? A Background-Swap Study on TrashNet with External Evaluation on RealWaste"
+type: software
+authors:
+  - family-names: Sengar
+    given-names: Anirudh
+    orcid: "https://orcid.org/0009-0000-6186-8979"
+    affiliation: "Department of Computer Science, Faculty of Engineering and IT, The British University in Dubai, Dubai, United Arab Emirates"
+  - family-names: Altaf
+    given-names: Suleiman
+    orcid: "https://orcid.org/0009-0006-8498-3041"
+    affiliation: "Department of Computer Science, Faculty of Engineering and IT, The British University in Dubai, Dubai, United Arab Emirates"
+  - family-names: Alkhatib
+    given-names: Manar
+    orcid: "https://orcid.org/0000-0003-3805-8163"
+    affiliation: "Department of Computer Science, Faculty of Engineering and IT, The British University in Dubai, Dubai, United Arab Emirates"
+repository-code: "https://github.com/anirudhsengar/waste-background-study"
+license: MIT
+keywords:
+  - waste classification
+  - shortcut learning
+  - counterfactual evaluation
+  - background randomisation
+  - circular economy
+preferred-citation:
+  type: article
+  title: "How Much Does the Background Matter in Waste Classification? A Background-Swap Study on TrashNet with External Evaluation on RealWaste"
+  authors:
+    - family-names: Sengar
+      given-names: Anirudh
+      orcid: "https://orcid.org/0009-0000-6186-8979"
+      affiliation: "Department of Computer Science, Faculty of Engineering and IT, The British University in Dubai, Dubai, United Arab Emirates"
+    - family-names: Altaf
+      given-names: Suleiman
+      orcid: "https://orcid.org/0009-0006-8498-3041"
+      affiliation: "Department of Computer Science, Faculty of Engineering and IT, The British University in Dubai, Dubai, United Arab Emirates"
+    - family-names: Alkhatib
+      given-names: Manar
+      orcid: "https://orcid.org/0000-0003-3805-8163"
+      affiliation: "Department of Computer Science, Faculty of Engineering and IT, The British University in Dubai, Dubai, United Arab Emirates"
+  journal: "Progress in Artificial Intelligence"
+  publisher:
+    name: Springer
+  year: 2027
+  notes: "Under review."
